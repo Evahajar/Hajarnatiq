@@ -15,7 +15,9 @@ Languages: C++, Python, SQL, HTML/CSS (web), JavaScript (basic)
 
 ## 📂 Featured Projects
 Veterinary Management System – [C++ OOP project with role-based access control](https://github.com/Evahajar/veterinary-management-system)
+
 - [E-commerce Database Analysis](https://github.com/Evahajar/E-commerce-Database-Analysis) – Getting your hands dirty on SQL queries & reporting from a real-world dataset
+
 Personal Portfolio Website(link to repo)Responsive HTML/CSS/JS site
 
 ---
